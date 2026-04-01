@@ -1,0 +1,1110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delta Tree Doctors | Professional Tree Service in Jonesboro, AR</title>
+  <meta name="description" content="Jonesboro's trusted tree care experts. Tree removal, trimming, stump grinding, and emergency storm damage. Licensed, insured, and locally owned. Free estimates.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    /* ========================================================
+       IRON TIGER DIGITAL — DESIGN SYSTEM v2.1
+       Complete A-grade foundation inlined for standalone demo.
+       ======================================================== */
+
+    /* --- Custom Properties ----------------------------------- */
+    :root {
+      /* Color — Brand */
+      --color-primary:        #1a1a2e;
+      --color-primary-light:  #2d2d4a;
+      --color-primary-dark:   #12121f;
+      --color-accent:         #22c55e;
+      --color-accent-dark:    #16a34a;
+      --color-accent-light:   #4ade80;
+      --color-secondary:      #3b82f6;
+      --color-secondary-dark: #2563eb;
+
+      /* Color — Surfaces */
+      --color-bg:             #ffffff;
+      --color-surface:        #f8fafc;
+      --color-surface-dark:   #0f172a;
+      --color-border:         #e2e8f0;
+
+      /* Color — Text */
+      --color-text:           #1e293b;
+      --color-text-muted:     #64748b;
+      --color-text-on-dark:   #f1f5f9;
+      --color-text-on-accent: #ffffff;
+
+      /* Gradients */
+      --gradient-accent:      linear-gradient(135deg, var(--color-accent), var(--color-accent-dark));
+      --gradient-hero:        linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-light) 100%);
+      --gradient-cta:         linear-gradient(135deg, var(--color-accent), var(--color-secondary));
+      --gradient-shimmer:     linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.04) 50%, transparent 100%);
+
+      /* Typography */
+      --font-family:          'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-size-xs:         0.75rem;
+      --font-size-sm:         0.875rem;
+      --font-size-base:       1rem;
+      --font-size-md:         1.125rem;
+      --font-size-lg:         1.25rem;
+      --font-size-xl:         1.5rem;
+      --font-size-2xl:        2rem;
+      --font-size-3xl:        2.5rem;
+      --font-size-4xl:        3rem;
+      --font-size-display:    clamp(2.75rem, 5vw + 1rem, 4.25rem);
+
+      --line-height-tight:    1.15;
+      --line-height-base:     1.6;
+      --line-height-loose:    1.8;
+
+      --font-weight-normal:   400;
+      --font-weight-medium:   500;
+      --font-weight-semibold: 600;
+      --font-weight-bold:     700;
+      --font-weight-extrabold:800;
+      --font-weight-black:    900;
+
+      /* Spacing — 8px grid */
+      --space-1:   0.25rem;
+      --space-2:   0.5rem;
+      --space-3:   0.75rem;
+      --space-4:   1rem;
+      --space-5:   1.25rem;
+      --space-6:   1.5rem;
+      --space-8:   2rem;
+      --space-10:  2.5rem;
+      --space-12:  3rem;
+      --space-16:  4rem;
+      --space-20:  5rem;
+      --space-24:  6rem;
+
+      /* Sizing */
+      --container-max:    1200px;
+      --container-wide:   1400px;
+      --container-narrow: 800px;
+      --section-py:       var(--space-24);
+      --section-px:       var(--space-6);
+
+      /* Border radius */
+      --radius-sm:    6px;
+      --radius-md:    10px;
+      --radius-lg:    12px;
+      --radius-xl:    16px;
+      --radius-2xl:   24px;
+      --radius-pill:  999px;
+
+      /* Shadows — multi-layer */
+      --shadow-sm:    0 1px 2px rgba(0,0,0,0.05);
+      --shadow-md:    0 4px 6px -1px rgba(0,0,0,0.07), 0 2px 4px -2px rgba(0,0,0,0.05);
+      --shadow-lg:    0 10px 15px -3px rgba(0,0,0,0.08), 0 4px 6px -4px rgba(0,0,0,0.04);
+      --shadow-xl:    0 20px 25px -5px rgba(0,0,0,0.1), 0 8px 10px -6px rgba(0,0,0,0.04);
+      --shadow-hover: 0 20px 40px -8px rgba(0,0,0,0.15), 0 8px 16px -4px rgba(0,0,0,0.08);
+      --shadow-glow:  0 0 20px rgba(34,197,94,0.15), 0 0 60px rgba(34,197,94,0.05);
+
+      /* Transitions */
+      --ease-out:     cubic-bezier(0.33, 1, 0.68, 1);
+      --ease-spring:  cubic-bezier(0.34, 1.56, 0.64, 1);
+      --ease-smooth:  cubic-bezier(0.4, 0, 0.2, 1);
+      --duration-fast:   150ms;
+      --duration-base:   300ms;
+      --duration-slow:   500ms;
+      --duration-reveal: 700ms;
+
+      /* Z-index */
+      --z-base:     1;
+      --z-dropdown: 100;
+      --z-sticky:   200;
+      --z-fixed:    300;
+      --z-overlay:  400;
+      --z-modal:    500;
+    }
+
+    /* --- Reset & Base ---------------------------------------- */
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      font-family: var(--font-family);
+      font-size: var(--font-size-md);
+      line-height: var(--line-height-base);
+      color: var(--color-text);
+      background-color: var(--color-bg);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a {
+      color: var(--color-accent-dark);
+      text-decoration: none;
+      transition: color var(--duration-fast) var(--ease-out);
+    }
+    a:hover { color: var(--color-accent); }
+    h1, h2, h3, h4, h5, h6 { font-weight: var(--font-weight-bold); line-height: var(--line-height-tight); color: var(--color-text); }
+    h1 { font-size: var(--font-size-3xl); }
+    h2 { font-size: var(--font-size-2xl); }
+    h3 { font-size: var(--font-size-xl); }
+
+    :focus-visible {
+      outline: 2px solid var(--color-accent);
+      outline-offset: 2px;
+      border-radius: var(--radius-sm);
+    }
+
+    /* --- Layout ---------------------------------------------- */
+    .container { width: 100%; max-width: var(--container-max); margin-inline: auto; padding-inline: var(--section-px); }
+    .container--wide { max-width: var(--container-wide); }
+    .container--narrow { max-width: var(--container-narrow); }
+    .section { padding-block: var(--section-py); padding-inline: var(--section-px); }
+    .section--surface { background-color: var(--color-surface); }
+    .section--dark { background-color: var(--color-surface-dark); color: var(--color-text-on-dark); }
+    .section--dark h2, .section--dark h3 { color: var(--color-text-on-dark); }
+
+    /* --- Buttons --------------------------------------------- */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2);
+      padding: var(--space-3) var(--space-6);
+      font-family: var(--font-family); font-size: var(--font-size-base); font-weight: var(--font-weight-semibold); line-height: 1;
+      border: 2px solid transparent; border-radius: var(--radius-pill); cursor: pointer; text-decoration: none; white-space: nowrap;
+      position: relative; overflow: hidden;
+      transition: transform var(--duration-fast) var(--ease-spring), box-shadow var(--duration-base) var(--ease-out), background-color var(--duration-base) var(--ease-out), border-color var(--duration-base) var(--ease-out);
+    }
+    .btn:active { transform: scale(0.97); }
+
+    /* Shine sweep on hover */
+    .btn::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(105deg, transparent 40%, rgba(255,255,255,0.2) 50%, transparent 60%);
+      transform: translateX(-100%);
+      transition: transform 0.5s var(--ease-out);
+      pointer-events: none;
+    }
+    .btn:hover::after { transform: translateX(100%); }
+
+    .btn--primary { background: var(--gradient-accent); color: var(--color-text-on-accent); box-shadow: 0 4px 14px rgba(34,197,94,0.3); }
+    .btn--primary:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 8px 28px rgba(34,197,94,0.4); color: var(--color-text-on-accent); }
+    .btn--secondary { background: transparent; color: var(--color-text-on-dark); border-color: rgba(255,255,255,0.3); }
+    .btn--secondary:hover { background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.5); transform: translateY(-2px); color: var(--color-text-on-dark); }
+    .btn--outline { background: transparent; color: var(--color-accent-dark); border-color: var(--color-accent); }
+    .btn--outline:hover { background: var(--color-accent); color: var(--color-text-on-accent); transform: translateY(-2px); }
+    .btn--lg { padding: var(--space-4) var(--space-8); font-size: var(--font-size-lg); }
+    .btn--sm { padding: var(--space-2) var(--space-4); font-size: var(--font-size-sm); }
+    .btn .btn__arrow { display: inline-block; transition: transform var(--duration-fast) var(--ease-spring); }
+    .btn:hover .btn__arrow { transform: translateX(5px); }
+
+    /* --- Cards ----------------------------------------------- */
+    .card { background: var(--color-bg); border-radius: var(--radius-xl); padding: var(--space-8); box-shadow: var(--shadow-md); transition: transform var(--duration-base) var(--ease-out), box-shadow var(--duration-base) var(--ease-out); }
+    .card:hover { transform: translateY(-8px); box-shadow: var(--shadow-hover); }
+    .card--bordered { border-top: 4px solid transparent; border-image: var(--gradient-accent) 1; }
+    .card--glass { background: rgba(255,255,255,0.06); backdrop-filter: blur(20px) saturate(1.2); -webkit-backdrop-filter: blur(20px) saturate(1.2); border: 1px solid rgba(255,255,255,0.1); }
+
+    /* --- Image Zoom ------------------------------------------ */
+    .img-zoom { overflow: hidden; border-radius: var(--radius-lg); }
+    .img-zoom img { transition: transform var(--duration-slow) var(--ease-out); }
+    .img-zoom:hover img { transform: scale(1.06); }
+
+    /* --- Scroll Reveal --------------------------------------- */
+    .reveal { opacity: 0; transform: translateY(40px); transition: opacity var(--duration-reveal) var(--ease-out), transform var(--duration-reveal) var(--ease-out); }
+    .reveal-left { opacity: 0; transform: translateX(-40px); transition: opacity var(--duration-reveal) var(--ease-out), transform var(--duration-reveal) var(--ease-out); }
+    .reveal-right { opacity: 0; transform: translateX(40px); transition: opacity var(--duration-reveal) var(--ease-out), transform var(--duration-reveal) var(--ease-out); }
+    .reveal-up { opacity: 0; transform: translateY(56px); transition: opacity var(--duration-reveal) var(--ease-out), transform var(--duration-reveal) var(--ease-out); }
+    .reveal-scale { opacity: 0; transform: scale(0.92); transition: opacity var(--duration-reveal) var(--ease-out), transform var(--duration-reveal) var(--ease-out); }
+    .reveal.is-visible, .reveal-left.is-visible, .reveal-right.is-visible, .reveal-up.is-visible, .reveal-scale.is-visible { opacity: 1; transform: translate(0) scale(1); }
+
+    /* Stagger children */
+    [data-stagger] > .reveal:nth-child(1), [data-stagger] > .reveal-up:nth-child(1) { transition-delay: 0ms; }
+    [data-stagger] > .reveal:nth-child(2), [data-stagger] > .reveal-up:nth-child(2) { transition-delay: 120ms; }
+    [data-stagger] > .reveal:nth-child(3), [data-stagger] > .reveal-up:nth-child(3) { transition-delay: 240ms; }
+    [data-stagger] > .reveal:nth-child(4), [data-stagger] > .reveal-up:nth-child(4) { transition-delay: 360ms; }
+    [data-stagger] > .reveal:nth-child(5), [data-stagger] > .reveal-up:nth-child(5) { transition-delay: 480ms; }
+    [data-stagger] > .reveal:nth-child(6), [data-stagger] > .reveal-up:nth-child(6) { transition-delay: 600ms; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal, .reveal-left, .reveal-right, .reveal-up, .reveal-scale { opacity: 1; transform: none; transition: none; }
+      .btn::after { display: none; }
+      @keyframes float { 0%, 100% { transform: none; } }
+      @keyframes float-slow { 0%, 100% { transform: none; } }
+      @keyframes pulse-ring { 0%, 100% { transform: none; opacity: 0; } }
+    }
+
+    /* --- Keyframe Animations --------------------------------- */
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+    }
+    @keyframes float-slow {
+      0%, 100% { transform: translateY(0) rotate(0deg); }
+      50% { transform: translateY(-20px) rotate(3deg); }
+    }
+    @keyframes pulse-ring {
+      0% { transform: scale(1); opacity: 0.4; }
+      100% { transform: scale(1.6); opacity: 0; }
+    }
+    @keyframes gradient-shift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* --- Typography Utilities -------------------------------- */
+    .text-display { font-size: var(--font-size-display); font-weight: var(--font-weight-black); line-height: 1.08; letter-spacing: -0.03em; }
+    .text-gradient { background: var(--gradient-accent); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .text-muted { color: var(--color-text-muted); }
+    .text-accent { color: var(--color-accent); }
+    .text-center { text-align: center; }
+    .text-balance { text-wrap: balance; }
+    .subtitle { font-size: var(--font-size-lg); color: var(--color-text-muted); line-height: var(--line-height-base); max-width: 640px; }
+    .section-label {
+      display: inline-flex; align-items: center; gap: var(--space-2);
+      font-size: var(--font-size-sm); font-weight: var(--font-weight-semibold);
+      text-transform: uppercase; letter-spacing: 0.1em; color: var(--color-accent); margin-bottom: var(--space-4);
+    }
+    .section-label::before {
+      content: ''; width: 8px; height: 8px; border-radius: 50%;
+      background: var(--color-accent); flex-shrink: 0;
+    }
+
+    /* --- Spacing --------------------------------------------- */
+    .mt-0 { margin-top: 0; } .mt-2 { margin-top: var(--space-2); } .mt-4 { margin-top: var(--space-4); } .mt-6 { margin-top: var(--space-6); } .mt-8 { margin-top: var(--space-8); } .mt-12 { margin-top: var(--space-12); }
+    .mb-0 { margin-bottom: 0; } .mb-2 { margin-bottom: var(--space-2); } .mb-4 { margin-bottom: var(--space-4); } .mb-6 { margin-bottom: var(--space-6); } .mb-8 { margin-bottom: var(--space-8); }
+    .gap-2 { gap: var(--space-2); } .gap-3 { gap: var(--space-3); } .gap-4 { gap: var(--space-4); } .gap-6 { gap: var(--space-6); } .gap-8 { gap: var(--space-8); }
+
+    /* --- Flex / Grid ----------------------------------------- */
+    .flex { display: flex; } .flex-col { flex-direction: column; } .flex-wrap { flex-wrap: wrap; }
+    .items-center { align-items: center; } .justify-center { justify-content: center; } .justify-between { justify-content: space-between; }
+    .grid { display: grid; } .grid-2 { grid-template-columns: repeat(2, 1fr); } .grid-3 { grid-template-columns: repeat(3, 1fr); } .grid-4 { grid-template-columns: repeat(4, 1fr); }
+
+    /* --- Pill ------------------------------------------------ */
+    .pill {
+      display: inline-flex; align-items: center; gap: var(--space-2);
+      padding: var(--space-2) var(--space-4);
+      background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.15);
+      border-radius: var(--radius-pill); font-size: var(--font-size-sm); font-weight: var(--font-weight-medium);
+      color: var(--color-text-on-dark); white-space: nowrap;
+      backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+    }
+    .pill svg { width: 14px; height: 14px; flex-shrink: 0; }
+    .pill--light { background: var(--color-surface); border-color: var(--color-border); color: var(--color-text); backdrop-filter: none; }
+    .pill--accent { background: rgba(34,197,94,0.12); border-color: rgba(34,197,94,0.25); color: var(--color-accent); }
+
+    /* --- Stars ----------------------------------------------- */
+    .stars { display: inline-flex; gap: 2px; color: #facc15; font-size: var(--font-size-lg); }
+
+    /* --- Responsive ------------------------------------------ */
+    @media (max-width: 1024px) {
+      :root { --section-py: var(--space-20); }
+      .grid-4 { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 768px) {
+      :root { --section-py: var(--space-16); --section-px: var(--space-4); }
+      h1 { font-size: clamp(1.75rem, 6vw, 2.5rem); }
+      h2 { font-size: clamp(1.5rem, 5vw, 2rem); }
+      .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+      .btn--lg { width: 100%; justify-content: center; }
+    }
+    @media (max-width: 390px) {
+      :root { --section-px: var(--space-3); }
+      .card { padding: var(--space-6); }
+    }
+
+    /* ========================================================
+       COMPONENT STYLES
+       ======================================================== */
+
+    /* --- Navigation ------------------------------------------ */
+    .nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: var(--z-fixed);
+      background: transparent;
+      transition: background var(--duration-base) var(--ease-out), box-shadow var(--duration-base) var(--ease-out);
+    }
+    .nav.is-scrolled {
+      background: rgba(26,26,46,0.95);
+      backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 1px 0 rgba(255,255,255,0.05);
+    }
+    .nav__inner {
+      max-width: var(--container-max); margin-inline: auto;
+      padding: var(--space-4) var(--section-px);
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .nav__brand {
+      font-size: var(--font-size-xl); font-weight: var(--font-weight-bold);
+      color: var(--color-text-on-dark); text-decoration: none;
+    }
+    .nav__brand:hover { color: var(--color-text-on-dark); }
+    .nav__brand .accent { color: var(--color-accent); }
+    .nav__links { display: flex; align-items: center; gap: var(--space-6); list-style: none; }
+    .nav__links a {
+      color: rgba(241,245,249,0.75); font-size: var(--font-size-sm); font-weight: var(--font-weight-medium);
+      transition: color var(--duration-fast) var(--ease-out);
+    }
+    .nav__links a:hover { color: var(--color-text-on-dark); }
+    .nav__cta { margin-left: var(--space-4); }
+    .nav__hamburger {
+      display: none; background: none; border: none; cursor: pointer;
+      padding: var(--space-2); color: var(--color-text-on-dark);
+    }
+    @media (max-width: 768px) {
+      .nav__links { display: none; }
+      .nav__cta { display: none; }
+      .nav__hamburger { display: flex; }
+      .nav__links.is-open {
+        display: flex; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0;
+        background: rgba(26,26,46,0.98); padding: var(--space-6); gap: var(--space-4);
+        backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+      }
+    }
+
+    /* --- Hero ------------------------------------------------ */
+    .hero {
+      position: relative; min-height: 92vh; display: flex; align-items: center;
+      background: var(--gradient-hero); overflow: hidden;
+    }
+    .hero__bg { position: absolute; inset: 0; z-index: 0; }
+    .hero__bg img { width: 100%; height: 100%; object-fit: cover; opacity: 0.2; filter: saturate(0.6); }
+    .hero__overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(160deg, rgba(26,26,46,0.95) 0%, rgba(26,26,46,0.78) 40%, rgba(26,26,46,0.92) 100%);
+      z-index: 1;
+    }
+    /* Decorative floating orbs */
+    .hero__orb { position: absolute; border-radius: 50%; pointer-events: none; z-index: 1; }
+    .hero__orb--1 {
+      width: 400px; height: 400px; top: -10%; right: -5%;
+      background: radial-gradient(circle, rgba(34,197,94,0.15) 0%, transparent 70%);
+      animation: float-slow 8s ease-in-out infinite;
+    }
+    .hero__orb--2 {
+      width: 300px; height: 300px; bottom: -8%; left: -8%;
+      background: radial-gradient(circle, rgba(59,130,246,0.1) 0%, transparent 70%);
+      animation: float-slow 10s ease-in-out infinite 2s;
+    }
+    .hero__orb--3 {
+      width: 150px; height: 150px; top: 30%; right: 20%;
+      background: radial-gradient(circle, rgba(34,197,94,0.08) 0%, transparent 70%);
+      animation: float 6s ease-in-out infinite 1s;
+    }
+    .hero__content {
+      position: relative; z-index: 2; width: 100%; max-width: var(--container-max);
+      margin-inline: auto; padding: var(--space-24) var(--section-px) var(--space-16);
+    }
+    .hero__label {
+      display: inline-flex; align-items: center; gap: var(--space-2);
+      font-size: var(--font-size-sm); font-weight: var(--font-weight-semibold);
+      text-transform: uppercase; letter-spacing: 0.12em; color: var(--color-accent);
+      margin-bottom: var(--space-6);
+    }
+    .hero__label::before {
+      content: ''; width: 32px; height: 2px; background: var(--color-accent);
+    }
+    .hero__title {
+      font-size: var(--font-size-display); font-weight: var(--font-weight-black);
+      line-height: 1.06; letter-spacing: -0.035em; color: var(--color-text-on-dark);
+      max-width: 740px; margin-bottom: var(--space-6); text-wrap: balance;
+    }
+    .hero__title .accent {
+      background: var(--gradient-accent); -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent; background-clip: text;
+    }
+    .hero__subtitle {
+      font-size: var(--font-size-lg); color: rgba(241,245,249,0.75);
+      max-width: 560px; margin-bottom: var(--space-10); line-height: var(--line-height-base);
+    }
+    .hero__actions { display: flex; flex-wrap: wrap; gap: var(--space-4); margin-bottom: var(--space-10); }
+    .hero__trust { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-bottom: var(--space-12); }
+    .hero__stats {
+      display: grid; grid-template-columns: repeat(3, auto); gap: var(--space-12);
+      padding-top: var(--space-8); border-top: 1px solid rgba(255,255,255,0.08);
+    }
+    .hero__stat-number {
+      font-size: var(--font-size-4xl); font-weight: var(--font-weight-black);
+      color: var(--color-accent); line-height: 1; letter-spacing: -0.02em;
+    }
+    .hero__stat-label {
+      font-size: var(--font-size-sm); color: rgba(241,245,249,0.5);
+      margin-top: var(--space-2); text-transform: uppercase; letter-spacing: 0.06em;
+      font-weight: var(--font-weight-medium);
+    }
+    @media (max-width: 768px) {
+      .hero { min-height: 85vh; }
+      .hero__content { padding-top: var(--space-20); padding-bottom: var(--space-12); }
+      .hero__actions { flex-direction: column; }
+      .hero__stats { grid-template-columns: repeat(3, 1fr); gap: var(--space-4); text-align: center; }
+      .hero__stat-number { font-size: var(--font-size-2xl); }
+      .hero__orb { display: none; }
+    }
+    @media (max-width: 390px) { .hero__stats { grid-template-columns: 1fr; gap: var(--space-4); } }
+
+    /* --- Trust Bar ------------------------------------------- */
+    .trust-bar {
+      padding: var(--space-8) var(--section-px);
+      background: var(--color-surface);
+      border-top: 1px solid var(--color-border);
+      border-bottom: 1px solid var(--color-border);
+    }
+    .trust-bar__inner {
+      max-width: var(--container-max); margin-inline: auto;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: var(--space-3);
+    }
+    .trust-badge {
+      display: inline-flex; align-items: center; gap: var(--space-2);
+      padding: var(--space-2) var(--space-5); background: var(--color-bg);
+      border: 1px solid var(--color-border); border-radius: var(--radius-pill);
+      font-size: var(--font-size-sm); font-weight: var(--font-weight-medium); color: var(--color-text); white-space: nowrap;
+      transition: border-color var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast) var(--ease-out);
+    }
+    .trust-badge:hover { border-color: var(--color-accent); box-shadow: 0 2px 8px rgba(34,197,94,0.1); }
+    .trust-badge__icon { display: flex; align-items: center; color: var(--color-accent); }
+    .trust-badge__icon svg { width: 16px; height: 16px; }
+    @media (max-width: 640px) {
+      .trust-bar__inner { gap: var(--space-2); }
+      .trust-badge { font-size: var(--font-size-xs); padding: var(--space-1) var(--space-3); }
+    }
+
+    /* --- Services Grid --------------------------------------- */
+    .services__header { text-align: center; max-width: 640px; margin-inline: auto; margin-bottom: var(--space-12); }
+    .services__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-6); max-width: var(--container-max); margin-inline: auto; }
+    .service-card {
+      background: var(--color-bg); border-radius: var(--radius-xl); padding: var(--space-8);
+      box-shadow: var(--shadow-md); border-top: 4px solid transparent; border-image: var(--gradient-accent) 1;
+      transition: transform var(--duration-base) var(--ease-out), box-shadow var(--duration-base) var(--ease-out);
+      display: flex; flex-direction: column;
+    }
+    .service-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-hover); }
+    .service-card__icon {
+      width: 56px; height: 56px; border-radius: var(--radius-lg); background: var(--gradient-accent);
+      display: flex; align-items: center; justify-content: center; color: #fff; font-size: 1.5rem; margin-bottom: var(--space-5); flex-shrink: 0;
+    }
+    .service-card__icon svg { width: 28px; height: 28px; }
+    .service-card__title { font-size: var(--font-size-xl); font-weight: var(--font-weight-bold); margin-bottom: var(--space-3); color: var(--color-text); }
+    .service-card__desc { font-size: var(--font-size-base); color: var(--color-text-muted); line-height: var(--line-height-base); margin-bottom: var(--space-6); flex-grow: 1; }
+    .service-card__link {
+      display: inline-flex; align-items: center; gap: var(--space-2);
+      font-weight: var(--font-weight-semibold); font-size: var(--font-size-sm); color: var(--color-accent-dark);
+      transition: gap var(--duration-fast) var(--ease-spring), color var(--duration-fast) var(--ease-out);
+    }
+    .service-card__link:hover { color: var(--color-accent); gap: var(--space-3); }
+    @media (max-width: 1024px) { .services__grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 640px) { .services__grid { grid-template-columns: 1fr; } }
+
+    /* --- Section Divider ------------------------------------- */
+    .divider { width: 100%; line-height: 0; overflow: hidden; }
+    .divider svg { display: block; width: 100%; height: auto; }
+    .divider--flip { transform: scaleY(-1); }
+
+    /* --- Process Timeline ------------------------------------ */
+    .process__header { text-align: center; max-width: 640px; margin-inline: auto; margin-bottom: var(--space-16); }
+    .process__timeline {
+      display: flex; align-items: flex-start; justify-content: center; gap: 0;
+      max-width: var(--container-max); margin-inline: auto; position: relative;
+    }
+    .process__step { flex: 1; text-align: center; position: relative; padding-inline: var(--space-4); }
+    .process__step:not(:last-child)::after {
+      content: ''; position: absolute; top: 28px; left: calc(50% + 28px);
+      width: calc(100% - 56px); height: 2px; background: var(--color-border);
+    }
+    .process__number {
+      width: 56px; height: 56px; border-radius: 50%; background: var(--gradient-accent);
+      color: #fff; font-size: var(--font-size-xl); font-weight: var(--font-weight-bold);
+      display: flex; align-items: center; justify-content: center; margin: 0 auto var(--space-6);
+      position: relative; z-index: 2; box-shadow: 0 4px 14px rgba(34,197,94,0.25);
+    }
+    .process__step-title { font-size: var(--font-size-lg); font-weight: var(--font-weight-bold); margin-bottom: var(--space-2); color: var(--color-text); }
+    .process__step-desc { font-size: var(--font-size-base); color: var(--color-text-muted); line-height: var(--line-height-base); max-width: 240px; margin-inline: auto; }
+    @media (max-width: 768px) {
+      .process__timeline { flex-direction: column; align-items: flex-start; gap: var(--space-8); padding-left: var(--space-10); }
+      .process__step { text-align: left; display: flex; gap: var(--space-5); align-items: flex-start; padding-inline: 0; }
+      .process__step:not(:last-child)::after { top: 56px; left: 27px; width: 2px; height: calc(100% + var(--space-8) - 56px); }
+      .process__number { margin: 0; flex-shrink: 0; }
+      .process__step-desc { max-width: none; }
+    }
+
+    /* --- Testimonials ---------------------------------------- */
+    .testimonials { position: relative; overflow: hidden; }
+    .testimonials__header { text-align: center; max-width: 640px; margin-inline: auto; margin-bottom: var(--space-12); }
+    .testimonials__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-6); max-width: var(--container-max); margin-inline: auto; }
+    .testimonial-card {
+      background: rgba(255,255,255,0.06); backdrop-filter: blur(20px) saturate(1.2); -webkit-backdrop-filter: blur(20px) saturate(1.2);
+      border: 1px solid rgba(255,255,255,0.1); border-radius: var(--radius-xl); padding: var(--space-8);
+      transition: transform var(--duration-base) var(--ease-out), border-color var(--duration-base) var(--ease-out);
+    }
+    .testimonial-card:hover { transform: translateY(-4px); border-color: rgba(34,197,94,0.3); }
+    .testimonial-card__stars { margin-bottom: var(--space-4); }
+    .testimonial-card__quote {
+      font-size: var(--font-size-base); color: rgba(241,245,249,0.85);
+      line-height: var(--line-height-loose); margin-bottom: var(--space-6); font-style: italic;
+    }
+    .testimonial-card__quote::before { content: '\201C'; font-size: 2rem; color: var(--color-accent); line-height: 0; vertical-align: -0.35em; margin-right: 4px; }
+    .testimonial-card__author { display: flex; align-items: center; gap: var(--space-3); }
+    .testimonial-card__photo { width: 48px; height: 48px; border-radius: 50%; object-fit: cover; border: 2px solid rgba(255,255,255,0.15); background: rgba(255,255,255,0.1); }
+    .testimonial-card__name { font-weight: var(--font-weight-semibold); color: var(--color-text-on-dark); font-size: var(--font-size-base); }
+    .testimonial-card__city { font-size: var(--font-size-sm); color: rgba(241,245,249,0.5); }
+    @media (max-width: 1024px) { .testimonials__grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 640px) { .testimonials__grid { grid-template-columns: 1fr; } }
+
+    /* --- CTA Gradient ---------------------------------------- */
+    .cta-gradient {
+      position: relative; padding: var(--space-20) var(--section-px);
+      background: var(--gradient-cta); overflow: hidden;
+    }
+    .cta-gradient::before {
+      content: ''; position: absolute; top: -50%; right: -20%; width: 500px; height: 500px;
+      border-radius: 50%; background: rgba(255,255,255,0.06); pointer-events: none;
+    }
+    .cta-gradient::after {
+      content: ''; position: absolute; bottom: -30%; left: -10%; width: 350px; height: 350px;
+      border-radius: 50%; background: rgba(255,255,255,0.04); pointer-events: none;
+    }
+    .cta-gradient__inner { position: relative; z-index: 2; max-width: var(--container-narrow); margin-inline: auto; text-align: center; }
+    .cta-gradient__title { font-size: var(--font-size-3xl); font-weight: var(--font-weight-black); color: #fff; line-height: var(--line-height-tight); margin-bottom: var(--space-4); text-wrap: balance; }
+    .cta-gradient__subtitle { font-size: var(--font-size-lg); color: rgba(255,255,255,0.85); margin-bottom: var(--space-8); max-width: 560px; margin-inline: auto; }
+    .cta-gradient__actions { display: flex; flex-wrap: wrap; gap: var(--space-4); justify-content: center; }
+    .cta-gradient .btn--white { background: #fff; color: var(--color-accent-dark); font-weight: var(--font-weight-bold); box-shadow: 0 4px 14px rgba(0,0,0,0.15); }
+    .cta-gradient .btn--white:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 8px 24px rgba(0,0,0,0.2); color: var(--color-accent-dark); }
+    .cta-gradient .btn--ghost { background: transparent; color: #fff; border-color: rgba(255,255,255,0.4); }
+    .cta-gradient .btn--ghost:hover { background: rgba(255,255,255,0.12); border-color: rgba(255,255,255,0.6); transform: translateY(-2px); color: #fff; }
+    @media (max-width: 768px) {
+      .cta-gradient__title { font-size: clamp(1.5rem, 6vw, 2.5rem); }
+      .cta-gradient__actions { flex-direction: column; align-items: center; }
+    }
+
+    /* --- Footer ---------------------------------------------- */
+    .footer { background: var(--color-primary-dark); color: rgba(241,245,249,0.7); position: relative; }
+    .footer__accent-border { height: 4px; background: var(--gradient-accent); }
+    .footer__inner {
+      max-width: var(--container-max); margin-inline: auto; padding: var(--space-16) var(--section-px) var(--space-8);
+      display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: var(--space-10);
+    }
+    .footer__brand-name { font-size: var(--font-size-xl); font-weight: var(--font-weight-bold); color: var(--color-text-on-dark); margin-bottom: var(--space-4); }
+    .footer__brand-desc { font-size: var(--font-size-base); line-height: var(--line-height-base); margin-bottom: var(--space-6); max-width: 320px; }
+    .footer__contact-item { display: flex; align-items: flex-start; gap: var(--space-3); margin-bottom: var(--space-3); font-size: var(--font-size-sm); }
+    .footer__contact-item svg { flex-shrink: 0; margin-top: 2px; color: var(--color-accent); }
+    .footer__contact-item a { color: rgba(241,245,249,0.7); transition: color var(--duration-fast) var(--ease-out); }
+    .footer__contact-item a:hover { color: var(--color-accent); }
+    .footer__heading { font-size: var(--font-size-sm); font-weight: var(--font-weight-bold); text-transform: uppercase; letter-spacing: 0.08em; color: var(--color-text-on-dark); margin-bottom: var(--space-5); }
+    .footer__links { list-style: none; }
+    .footer__links li { margin-bottom: var(--space-3); }
+    .footer__links a { font-size: var(--font-size-sm); color: rgba(241,245,249,0.6); transition: color var(--duration-fast) var(--ease-out), padding-left var(--duration-fast) var(--ease-out); }
+    .footer__links a:hover { color: var(--color-accent); padding-left: 4px; }
+    .footer__social { display: flex; gap: var(--space-3); margin-top: var(--space-6); }
+    .footer__social a {
+      width: 40px; height: 40px; border-radius: 50%; background: rgba(255,255,255,0.06);
+      display: flex; align-items: center; justify-content: center; color: rgba(241,245,249,0.6);
+      transition: background var(--duration-fast) var(--ease-out), color var(--duration-fast) var(--ease-out), transform var(--duration-fast) var(--ease-spring);
+    }
+    .footer__social a:hover { background: var(--color-accent); color: #fff; transform: translateY(-2px); }
+    .footer__bottom {
+      max-width: var(--container-max); margin-inline: auto; padding: var(--space-6) var(--section-px);
+      border-top: 1px solid rgba(255,255,255,0.08);
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: var(--space-4); font-size: var(--font-size-xs); color: rgba(241,245,249,0.4);
+    }
+    .footer__legal { display: flex; gap: var(--space-4); }
+    .footer__legal a { color: rgba(241,245,249,0.4); }
+    .footer__legal a:hover { color: var(--color-accent); }
+    @media (max-width: 1024px) { .footer__inner { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 640px) {
+      .footer__inner { grid-template-columns: 1fr; gap: var(--space-8); }
+      .footer__bottom { flex-direction: column; text-align: center; }
+    }
+
+    /* --- Mobile CTA Bar -------------------------------------- */
+    .mobile-cta {
+      display: none; position: fixed; bottom: 0; left: 0; right: 0;
+      z-index: var(--z-fixed);
+      background: var(--color-primary-dark);
+      border-top: 1px solid rgba(255,255,255,0.08);
+      padding: var(--space-3) var(--space-4);
+    }
+    .mobile-cta__inner {
+      display: flex; gap: var(--space-3); max-width: var(--container-max); margin-inline: auto;
+    }
+    .mobile-cta__inner .btn { flex: 1; justify-content: center; }
+    @media (max-width: 768px) { .mobile-cta { display: block; } body { padding-bottom: 72px; } }
+
+    /* --- Avatar placeholder (demo) --------------------------- */
+    .avatar-placeholder {
+      width: 48px; height: 48px; border-radius: 50%;
+      background: var(--gradient-accent); display: flex; align-items: center;
+      justify-content: center; color: #fff; font-weight: var(--font-weight-bold);
+      font-size: var(--font-size-lg); flex-shrink: 0;
+      border: 2px solid rgba(255,255,255,0.15);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="nav" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="#" class="nav__brand">Delta<span class="accent">Tree</span>Doctors</a>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#process">How It Works</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="tel:8705551247" class="btn btn--primary btn--sm nav__cta">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        (870) 555-1247
+      </a>
+      <button class="nav__hamburger" aria-label="Toggle menu" aria-expanded="false" id="nav-toggle">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" aria-label="Hero">
+    <div class="hero__bg">
+      <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?w=1920&q=80" alt="" loading="eager" fetchpriority="high">
+    </div>
+    <div class="hero__overlay"></div>
+    <div class="hero__orb hero__orb--1" aria-hidden="true"></div>
+    <div class="hero__orb hero__orb--2" aria-hidden="true"></div>
+    <div class="hero__orb hero__orb--3" aria-hidden="true"></div>
+
+    <div class="hero__content">
+      <div class="hero__label">Trusted Local Experts</div>
+      <h1 class="hero__title">Jonesboro's Trusted <span class="accent">Tree Care</span> Experts</h1>
+      <p class="hero__subtitle">Professional tree removal, trimming, and stump grinding for residential and commercial properties across Northeast Arkansas. Licensed, insured, and locally owned.</p>
+
+      <div class="hero__actions">
+        <a href="#contact" class="btn btn--primary btn--lg">
+          Get Your Free Estimate <span class="btn__arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a href="tel:8705551247" class="btn btn--secondary btn--lg">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          (870) 555-1247
+        </a>
+      </div>
+
+      <div class="hero__trust">
+        <span class="pill">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          Licensed &amp; Insured
+        </span>
+        <span class="pill">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          Free Estimates
+        </span>
+        <span class="pill">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          Same-Day Emergency Service
+        </span>
+      </div>
+
+      <div class="hero__stats">
+        <div>
+          <div class="hero__stat-number" data-counter>15+</div>
+          <div class="hero__stat-label">Years Experience</div>
+        </div>
+        <div>
+          <div class="hero__stat-number" data-counter>3,200+</div>
+          <div class="hero__stat-label">Trees Serviced</div>
+        </div>
+        <div>
+          <div class="hero__stat-number" data-counter>4.9</div>
+          <div class="hero__stat-label">Google Rating</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TRUST BAR ===== -->
+  <section class="trust-bar" aria-label="Trust badges">
+    <div class="trust-bar__inner">
+      <span class="trust-badge">
+        <span class="trust-badge__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
+        Fully Insured
+      </span>
+      <span class="trust-badge">
+        <span class="trust-badge__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></span>
+        ISA Certified Arborist
+      </span>
+      <span class="trust-badge">
+        <span class="trust-badge__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg></span>
+        Locally Owned
+      </span>
+      <span class="trust-badge">
+        <span class="trust-badge__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span>
+        4.9 Star Google Rating
+      </span>
+      <span class="trust-badge">
+        <span class="trust-badge__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg></span>
+        Free Estimates
+      </span>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="services section" id="services" aria-labelledby="services-title">
+    <div class="container">
+      <div class="services__header reveal">
+        <span class="section-label">Our Services</span>
+        <h2 id="services-title">Complete Tree Care for Jonesboro Properties</h2>
+        <p class="subtitle mt-4">From routine trimming to emergency storm damage cleanup, our certified team handles every aspect of tree care with precision and safety.</p>
+      </div>
+
+      <div class="services__grid" data-stagger>
+        <article class="service-card reveal">
+          <div class="service-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V8"/><path d="M5 12H2a10 10 0 0020 0h-3"/><path d="M12 2a5 5 0 015 5"/><path d="M12 2a5 5 0 00-5 5"/></svg>
+          </div>
+          <h3 class="service-card__title">Tree Removal</h3>
+          <p class="service-card__desc">Safe removal of dead, diseased, or hazardous trees. We handle trees of all sizes, including difficult-access locations near structures and power lines.</p>
+          <a href="services/tree-removal.html" class="service-card__link">Learn More <span aria-hidden="true">&rarr;</span></a>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 12l2 2 4-4"/></svg>
+          </div>
+          <h3 class="service-card__title">Tree Trimming</h3>
+          <p class="service-card__desc">Precision pruning and crown shaping to improve tree health, appearance, and safety. Regular trimming prevents storm damage and keeps your landscape beautiful.</p>
+          <a href="services/tree-trimming.html" class="service-card__link">Learn More <span aria-hidden="true">&rarr;</span></a>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+          </div>
+          <h3 class="service-card__title">Stump Grinding</h3>
+          <p class="service-card__desc">Complete stump removal below ground level so you can reclaim your yard. Our industrial grinders handle stumps of any diameter quickly and cleanly.</p>
+          <a href="services/stump-grinding.html" class="service-card__link">Learn More <span aria-hidden="true">&rarr;</span></a>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          </div>
+          <h3 class="service-card__title">Storm Damage</h3>
+          <p class="service-card__desc">24/7 emergency response for storm-damaged trees. We'll clear debris, remove fallen trees, and secure your property quickly after severe weather.</p>
+          <a href="services/storm-damage.html" class="service-card__link">Learn More <span aria-hidden="true">&rarr;</span></a>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/></svg>
+          </div>
+          <h3 class="service-card__title">Lot Clearing</h3>
+          <p class="service-card__desc">Full land and lot clearing for construction, agriculture, or landscaping projects. We remove trees, brush, and vegetation to prepare your property.</p>
+          <a href="services/lot-clearing.html" class="service-card__link">Learn More <span aria-hidden="true">&rarr;</span></a>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 22h20"/><path d="M6 22V6a2 2 0 012-2h8a2 2 0 012 2v16"/><path d="M10 8h4"/><path d="M10 12h4"/><path d="M10 16h4"/></svg>
+          </div>
+          <h3 class="service-card__title">Tree Health Assessment</h3>
+          <p class="service-card__desc">Comprehensive tree health evaluations by our certified arborist. We identify disease, pest infestations, and structural issues before they become costly.</p>
+          <a href="services/tree-health.html" class="service-card__link">Learn More <span aria-hidden="true">&rarr;</span></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WAVE DIVIDER ===== -->
+  <div class="divider" aria-hidden="true">
+    <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,48 C240,80 480,0 720,40 C960,80 1200,16 1440,48 L1440,80 L0,80 Z" fill="#f8fafc"/>
+    </svg>
+  </div>
+
+  <!-- ===== PROCESS TIMELINE ===== -->
+  <section class="process section section--surface" id="process" aria-labelledby="process-title">
+    <div class="container">
+      <div class="process__header reveal">
+        <span class="section-label">How It Works</span>
+        <h2 id="process-title">Getting Started Is Simple</h2>
+        <p class="subtitle mt-4">From your first call to a clean yard, we make professional tree care effortless.</p>
+      </div>
+
+      <div class="process__timeline" data-stagger>
+        <div class="process__step reveal">
+          <div class="process__number">1</div>
+          <div>
+            <h3 class="process__step-title">Free Consultation</h3>
+            <p class="process__step-desc">Call us or fill out our form. We'll discuss your needs and schedule a convenient time for an on-site evaluation.</p>
+          </div>
+        </div>
+        <div class="process__step reveal">
+          <div class="process__number">2</div>
+          <div>
+            <h3 class="process__step-title">On-Site Assessment</h3>
+            <p class="process__step-desc">Our certified arborist visits your property to evaluate the trees, identify risks, and provide a detailed written estimate.</p>
+          </div>
+        </div>
+        <div class="process__step reveal">
+          <div class="process__number">3</div>
+          <div>
+            <h3 class="process__step-title">Expert Execution</h3>
+            <p class="process__step-desc">Our insured crew arrives on schedule with professional equipment. We work safely and efficiently to complete the job right.</p>
+          </div>
+        </div>
+        <div class="process__step reveal">
+          <div class="process__number">4</div>
+          <div>
+            <h3 class="process__step-title">Clean &amp; Complete</h3>
+            <p class="process__step-desc">We haul away all debris and leave your property cleaner than we found it. Your satisfaction is guaranteed.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WAVE DIVIDER (flipped) ===== -->
+  <div class="divider divider--flip" aria-hidden="true">
+    <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,48 C240,80 480,0 720,40 C960,80 1200,16 1440,48 L1440,80 L0,80 Z" fill="#f8fafc"/>
+    </svg>
+  </div>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials section section--dark" id="testimonials" aria-labelledby="testimonials-title">
+    <div class="container">
+      <div class="testimonials__header reveal">
+        <span class="section-label">Customer Reviews</span>
+        <h2 id="testimonials-title">What Jonesboro Homeowners Say</h2>
+      </div>
+
+      <div class="testimonials__grid" data-stagger>
+        <blockquote class="testimonial-card reveal">
+          <div class="testimonial-card__stars stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testimonial-card__quote">Had a massive oak leaning toward our roof after the April storms. Delta Tree Doctors came out same day, assessed the situation, and removed it safely the next morning. Incredible work and very fair pricing.</p>
+          <div class="testimonial-card__author">
+            <div class="avatar-placeholder">MR</div>
+            <div>
+              <div class="testimonial-card__name">Marcus Reynolds</div>
+              <div class="testimonial-card__city">Jonesboro, AR</div>
+            </div>
+          </div>
+        </blockquote>
+
+        <blockquote class="testimonial-card reveal">
+          <div class="testimonial-card__stars stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testimonial-card__quote">We hired them to trim several large trees and grind two stumps in our backyard. The crew was professional, on time, and left our yard spotless. Already recommended them to three neighbors.</p>
+          <div class="testimonial-card__author">
+            <div class="avatar-placeholder">SK</div>
+            <div>
+              <div class="testimonial-card__name">Sarah Kingsley</div>
+              <div class="testimonial-card__city">Brookland, AR</div>
+            </div>
+          </div>
+        </blockquote>
+
+        <blockquote class="testimonial-card reveal">
+          <div class="testimonial-card__stars stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p class="testimonial-card__quote">Best tree service in the area, hands down. Their arborist spotted a disease spreading to our healthy trees that two other companies missed. Saved us thousands in the long run. Five stars.</p>
+          <div class="testimonial-card__author">
+            <div class="avatar-placeholder">DW</div>
+            <div>
+              <div class="testimonial-card__name">David Whitmore</div>
+              <div class="testimonial-card__city">Paragould, AR</div>
+            </div>
+          </div>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA GRADIENT ===== -->
+  <section class="cta-gradient" id="contact" aria-label="Call to action">
+    <div class="cta-gradient__inner reveal">
+      <h2 class="cta-gradient__title">Ready to Transform Your Property?</h2>
+      <p class="cta-gradient__subtitle">Get a free, no-obligation estimate from Jonesboro's most trusted tree care professionals. Same-day quotes available.</p>
+      <div class="cta-gradient__actions">
+        <a href="#contact" class="btn btn--white btn--lg">
+          Get Your Free Estimate <span class="btn__arrow" aria-hidden="true">&rarr;</span>
+        </a>
+        <a href="tel:8705551247" class="btn btn--ghost btn--lg">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          (870) 555-1247
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__accent-border"></div>
+    <div class="footer__inner">
+      <div>
+        <div class="footer__brand-name">Delta Tree Doctors</div>
+        <p class="footer__brand-desc">Professional tree care services for residential and commercial properties across Northeast Arkansas. Licensed, insured, and committed to safety.</p>
+        <div class="footer__contact-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          <a href="tel:8705551247">(870) 555-1247</a>
+        </div>
+        <div class="footer__contact-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 7L2 7"/></svg>
+          <a href="mailto:info@deltatreedoctors.com">info@deltatreedoctors.com</a>
+        </div>
+        <div class="footer__contact-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Jonesboro, AR 72401</span>
+        </div>
+        <div class="footer__social">
+          <a href="#" aria-label="Facebook" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" aria-label="Google Business" rel="noopener noreferrer">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 01-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <nav aria-label="Services">
+        <div class="footer__heading">Services</div>
+        <ul class="footer__links">
+          <li><a href="services/tree-removal.html">Tree Removal</a></li>
+          <li><a href="services/tree-trimming.html">Tree Trimming</a></li>
+          <li><a href="services/stump-grinding.html">Stump Grinding</a></li>
+          <li><a href="services/storm-damage.html">Storm Damage</a></li>
+          <li><a href="services/lot-clearing.html">Lot Clearing</a></li>
+          <li><a href="services/tree-health.html">Tree Health</a></li>
+        </ul>
+      </nav>
+
+      <nav aria-label="Service areas">
+        <div class="footer__heading">Service Areas</div>
+        <ul class="footer__links">
+          <li><a href="#">Jonesboro</a></li>
+          <li><a href="#">Paragould</a></li>
+          <li><a href="#">Brookland</a></li>
+          <li><a href="#">Bay</a></li>
+          <li><a href="#">Bono</a></li>
+          <li><a href="#">Lake City</a></li>
+        </ul>
+      </nav>
+
+      <nav aria-label="Company">
+        <div class="footer__heading">Company</div>
+        <ul class="footer__links">
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer__bottom">
+      <span>&copy; 2026 Delta Tree Doctors. All rights reserved.</span>
+      <div class="footer__legal">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== MOBILE CTA BAR ===== -->
+  <div class="mobile-cta" aria-label="Mobile actions">
+    <div class="mobile-cta__inner">
+      <a href="tel:8705551247" class="btn btn--primary btn--sm">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        Call Now
+      </a>
+      <a href="#contact" class="btn btn--outline btn--sm">
+        Free Estimate
+      </a>
+    </div>
+  </div>
+
+  <!-- ===== SCRIPTS ===== -->
+  <script>
+    /* --- Navigation scroll state --- */
+    (function () {
+      var nav = document.querySelector('.nav');
+      if (!nav) return;
+      function check() {
+        nav.classList.toggle('is-scrolled', window.scrollY > 40);
+      }
+      window.addEventListener('scroll', check, { passive: true });
+      check();
+
+      var toggle = document.getElementById('nav-toggle');
+      var links = document.getElementById('nav-links');
+      if (toggle && links) {
+        toggle.addEventListener('click', function () {
+          var open = links.classList.toggle('is-open');
+          toggle.setAttribute('aria-expanded', open);
+        });
+      }
+    })();
+
+    /* --- Scroll Reveal + Counter Animation (animations.js v2.1 inlined) --- */
+    (function () {
+      'use strict';
+      var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      /* Counter animation for stats */
+      function animateCounter(el) {
+        var raw = el.textContent.trim();
+        var match = raw.match(/^([\d,]+)/);
+        if (!match) return;
+        var target = parseInt(match[1].replace(/,/g, ''), 10);
+        var suffix = raw.slice(match[1].length);
+        var comma = match[1].indexOf(',') !== -1;
+        var duration = 1600;
+        var start = performance.now();
+        function step(now) {
+          var t = Math.min((now - start) / duration, 1);
+          t = 1 - (1 - t) * (1 - t); /* ease-out quad */
+          var val = Math.round(t * target);
+          el.textContent = (comma ? val.toLocaleString() : val) + suffix;
+          if (t < 1) requestAnimationFrame(step);
+        }
+        el.textContent = '0' + suffix;
+        requestAnimationFrame(step);
+      }
+
+      /* Scroll reveal observer */
+      if (!reduced) {
+        var revealObserver = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                revealObserver.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12, rootMargin: '0px 0px -50px 0px' }
+        );
+        document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-up, .reveal-scale').forEach(function (el) {
+          revealObserver.observe(el);
+        });
+      }
+
+      /* Counter observer */
+      var counters = document.querySelectorAll('[data-counter]');
+      if (counters.length) {
+        var counterObserver = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                if (!reduced) animateCounter(entry.target);
+                counterObserver.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.3 }
+        );
+        counters.forEach(function (el) { counterObserver.observe(el); });
+      }
+    })();
+  </script>
+
+</body>
+</html>

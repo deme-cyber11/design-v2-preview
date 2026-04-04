@@ -152,11 +152,14 @@
 
     /* Scroll Reveal */
     .reveal {
-      opacity: 0;
+      opacity: 1;
       transform: translateY(30px);
       transition: opacity 0.7s ease, transform 0.7s ease;
     }
-    .reveal.visible {
+    html.js .reveal {
+      opacity: 0;
+    }
+    html.js .reveal.visible {
       opacity: 1;
       transform: translateY(0);
     }
@@ -1953,6 +1956,7 @@
 
   <!-- ===== JAVASCRIPT ===== -->
   <script>
+    document.documentElement.classList.add('js');
     // Nav scroll effect
     var nav = document.getElementById('nav');
     window.addEventListener('scroll', function() {
